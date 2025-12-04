@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Información del Proyecto</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Información del Proyecto</h1>
+    <p>Propagación Direccional De Errores En Una Red Eléctrica Inteligente</p>
+</header>
+
+<section class="info-section">
+
+    <h2>Autor:</h2>
+    <p><strong>Jennifer Rivera Andrade</strong></p>
+    <h2>Grupo: </h2>
+    <p><strong> 141 </strong></p>
+    <h2>Materia:</h2>
+    <p><strong>Cálculo de Varias Variables</strong></p>
+
+    <h2>Función Principal</h2>
+    <p>
+        La función utilizada para modelar la propagación es:
+    </p>
+    <pre class="formula">f(x, y, t) = sin(x + t) · cos(y + t)</pre>
+
+    <h2>Gradiente (Dirección de Propagación)</h2>
+    <p>El gradiente describe hacia dónde aumenta más rápido la función.</p>
+
+    <pre class="formula">
+∂f/∂x = cos(x + t) · cos(y + t)
+∂f/∂y = −sin(x + t) · sin(y + t)
+    </pre>
+
+    <h2>Significado de Variables</h2>
+    <center> <ul>
+        <li><strong>x, y:</strong> Coordenadas espaciales</li>
+        <li><strong>t:</strong> Tiempo (da animación dinámica)</li>
+        <li><strong>f(x,y,t):</strong> Función representada</li>
+        <li><strong>∇f:</strong> Vector gradiente (dirección del cambio máximo)</li>
+    </ul></center>
+
+    <h2>Descripción del Funcionamiento</h2>
+    <p>
+        El programa dibuja un campo direccional donde cada flecha representa la
+        dirección del gradiente de la función. Conforme avanza el tiempo, la función
+        se desplaza y las flechas cambian de dirección generando un efecto de propagación.
+    </p>
+    <p>
+        También se muestran puntos rojos que se mueven siguiendo la dirección del gradiente, visualizando cómo se propagaría un error o perturbación en el sistema.
+    </p>
+
+    <button class="info-btn" onclick="location.href='index.html'">
+        Regresar a la simulación
+    </button>
+</section>
+
+</body>
+</html>
